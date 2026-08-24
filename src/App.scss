@@ -486,11 +486,11 @@ body {
     }
 
     .heading-3 {
-        grid-row: 1;
+        grid-row: 2;
     }
 
     &__list {
-        grid-row: 2;
+        grid-row: 3;
 
         @media only screen and (max-width: $bp-2) {
             display: flex;
